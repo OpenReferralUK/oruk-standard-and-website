@@ -937,9 +937,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microlink/react-json-view@npm:^1.31.50":
-  version: 1.31.50
-  resolution: "@microlink/react-json-view@npm:1.31.50"
+"@microlink/react-json-view@npm:^1.31.52":
+  version: 1.31.52
+  resolution: "@microlink/react-json-view@npm:1.31.52"
   dependencies:
     react-base16-styling: "npm:~0.10.0"
     react-lifecycles-compat: "npm:~3.0.4"
@@ -947,7 +947,7 @@ __metadata:
   peerDependencies:
     react: ">= 15"
     react-dom: ">= 15"
-  checksum: 10c0/d05d07ad51b31776d0b9d226a099dd8f95dfc0c99867059c5ecaabe1b1babc76e182e49bdeb471780acd72fde031abd859fee3bfc5bef0d4f5366f421c73f16a
+  checksum: 10c0/c6b518f09b03d4b49b8ad920be91fec1dd27ef408638e9c95812bf7061160b813bf41ce63287b862ce4ea1d37bb0068a37cc6e7ee2811578a8544b71e79dfad9
   languageName: node
   linkType: hard
 
@@ -1818,12 +1818,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:^19.3.0":
-  version: 19.3.0
-  resolution: "@types/react@npm:19.3.0"
+"@types/react@npm:^19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c0/fbcabf303f935ca9f36ed2dcf81751cf84744098c5a683c8a62a0fa7edd31714b48d5c46b12fd0014f7f2dfe4d9ec6de428a850748eec719a70294e51029551b
+  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
   languageName: node
   linkType: hard
 
@@ -3782,9 +3782,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-react-parser@npm:^6.1.9":
-  version: 6.1.9
-  resolution: "html-react-parser@npm:6.1.9"
+"html-react-parser@npm:^6.1.10":
+  version: 6.1.10
+  resolution: "html-react-parser@npm:6.1.10"
   dependencies:
     domhandler: "npm:6.0.1"
     html-dom-parser: "npm:8.0.2"
@@ -3796,7 +3796,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/9cc13b894a72b38a7685a925b90b964e934f22e5d61acbf4bff0716e5a5412b206a39dd2f0e9a275a3229834dcf937cd065763ecaa2fd843a2f0b12723761ebd
+  checksum: 10c0/79a6051c15519f391f7cf85100f1e8d4fc620261b011c0fb50041e350b03b1349067f7a8e3caacbea6193d0465ba801649fa0a47a4876017152987be0ac6af63
   languageName: node
   linkType: hard
 
@@ -4555,12 +4555,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^18.2.0":
-  version: 18.2.0
-  resolution: "marked@npm:18.2.0"
+"marked@npm:^18.2.1":
+  version: 18.2.1
+  resolution: "marked@npm:18.2.1"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/7766e5564cc6dbe3e8d6ee0091f3a4656002dd993817e68c5510e2ff1fa1d6456c9bcd18af1a4a5e8ea87382832a07026c109ab333913f125d51c93f29ba9017
+  checksum: 10c0/6b266b2b20b2cc7e4275087f6c32f8a1b7f9ce5e73e233a4f46614a59617b7afc8d613bbcb57bacaea5da8f6ad5a830fe10384564106d2d1afb354ba1b0bb9e0
   languageName: node
   linkType: hard
 
@@ -5440,7 +5440,7 @@ __metadata:
   dependencies:
     "@axe-core/playwright": "npm:^4.14.0"
     "@eslint/js": "npm:^10.0.1"
-    "@microlink/react-json-view": "npm:^1.31.50"
+    "@microlink/react-json-view": "npm:^1.31.52"
     "@next/eslint-plugin-next": "npm:^16.4.6"
     "@octokit/auth-app": "npm:^8.3.1"
     "@playwright/test": "npm:^1.65.0"
@@ -5450,7 +5450,7 @@ __metadata:
     "@testing-library/user-event": "npm:^14.6.10"
     "@types/js-yaml": "npm:^4.0.9"
     "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
     "@typescript-eslint/eslint-plugin": "npm:^8.72.2"
     "@typescript-eslint/parser": "npm:^8.72.2"
@@ -5464,12 +5464,12 @@ __metadata:
     eslint-plugin-react: "npm:^7.37.5"
     eslint-plugin-react-hooks: "npm:^7.1.1"
     gray-matter: "npm:^4.0.3"
-    html-react-parser: "npm:^6.1.9"
+    html-react-parser: "npm:^6.1.10"
     husky: "npm:^9.1.7"
     js-yaml: "npm:^5.5.0"
     jsdom: "npm:^31.0.0"
     lint-staged: "npm:^17.6.0"
-    marked: "npm:^18.2.0"
+    marked: "npm:^18.2.1"
     mongodb: "npm:^7.9.0"
     next: "npm:^16.4.6"
     octokit: "npm:^5.0.5"
