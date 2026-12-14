@@ -916,9 +916,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microlink/react-json-view@npm:^1.31.53":
-  version: 1.31.53
-  resolution: "@microlink/react-json-view@npm:1.31.53"
+"@microlink/react-json-view@npm:^1.31.56":
+  version: 1.31.56
+  resolution: "@microlink/react-json-view@npm:1.31.56"
   dependencies:
     react-base16-styling: "npm:~0.10.0"
     react-lifecycles-compat: "npm:~3.0.4"
@@ -926,7 +926,7 @@ __metadata:
   peerDependencies:
     react: ">= 15"
     react-dom: ">= 15"
-  checksum: 10c0/178a79131843e9a4fc5d0c5770436fca42006c027408a08d866bd7e2fdc7b06904070871db282307718463d12ca2881993af8d28ca40649ca9b85c1417dc3582
+  checksum: 10c0/d01622a071a17feb36adb6b630a9b9367a1545433cb6390b6c0c4d549a96d4401ce63dc7793de03eb837fcb7a7b53e89211a9ae75ce8d8c2f73d1d968dc344ff
   languageName: node
   linkType: hard
 
@@ -5441,7 +5441,7 @@ __metadata:
   dependencies:
     "@axe-core/playwright": "npm:^4.14.1"
     "@eslint/js": "npm:^10.0.1"
-    "@microlink/react-json-view": "npm:^1.31.53"
+    "@microlink/react-json-view": "npm:^1.31.56"
     "@next/eslint-plugin-next": "npm:^16.5.0"
     "@octokit/auth-app": "npm:^8.3.1"
     "@playwright/test": "npm:^1.65.2"
