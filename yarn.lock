@@ -3790,9 +3790,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-react-parser@npm:^6.1.12":
-  version: 6.1.12
-  resolution: "html-react-parser@npm:6.1.12"
+"html-react-parser@npm:^6.1.13":
+  version: 6.1.13
+  resolution: "html-react-parser@npm:6.1.13"
   dependencies:
     domhandler: "npm:6.0.1"
     html-dom-parser: "npm:8.1.0"
@@ -3804,7 +3804,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/8532225d3df76e4574d1a914918289ed4eebc514d2fdde5ff980f2a2597e651c4061b0cf7775341d345b800fc1e4898512b270b5d8a08f1bac91f2bbd5a5f898
+  checksum: 10c0/2153f1941cbd1b04635f6b042fe65f8b1e5732d9c895a1e8574f26d5ae266715dfaaf044870002a6c37f4aa9d653e84bdf4e95818f3186e33455cd30606d6be0
   languageName: node
   linkType: hard
 
@@ -4556,12 +4556,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^18.4.1":
-  version: 18.4.1
-  resolution: "marked@npm:18.4.1"
+"marked@npm:^18.4.2":
+  version: 18.4.2
+  resolution: "marked@npm:18.4.2"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/83952c7edf1c3673e314cecdada4f63953053afcc50fee1f55cddb1afabb03f73b8d4b5ae61dbbc19c40fd80023abdb78d6a22a1565fc87432356c0928d19c1a
+  checksum: 10c0/e1ac4f2f9b5db5a3bed6ab63fc18d92ecf36af6e879f5d6caeb5828b07cc822c30bc4f4e9a92e533374c8345f681cd78ef89c314ce7af513ad5c66feb444124b
   languageName: node
   linkType: hard
 
@@ -5465,12 +5465,12 @@ __metadata:
     eslint-plugin-react: "npm:^7.37.5"
     eslint-plugin-react-hooks: "npm:^7.1.1"
     gray-matter: "npm:^4.0.3"
-    html-react-parser: "npm:^6.1.12"
+    html-react-parser: "npm:^6.1.13"
     husky: "npm:^9.1.7"
     js-yaml: "npm:^5.6.0"
     jsdom: "npm:^31.2.0"
     lint-staged: "npm:^17.7.0"
-    marked: "npm:^18.4.1"
+    marked: "npm:^18.4.2"
     mongodb: "npm:^7.10.0"
     next: "npm:^16.5.1"
     octokit: "npm:^5.0.7"
