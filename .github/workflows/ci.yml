@@ -89,7 +89,7 @@ jobs:
         run: yarn test --coverage --passWithNoTests
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           directory: ./coverage
           fail_ci_if_error: false
@@ -424,7 +424,7 @@ jobs:
           echo "Release tag: $tag"
 
       - name: Create GitHub release
-        uses: softprops/action-gh-release@v3.0.6
+        uses: softprops/action-gh-release@v3.1.1
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
           name: Release ${{ steps.tag.outputs.tag }}
